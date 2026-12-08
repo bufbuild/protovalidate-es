@@ -262,7 +262,7 @@ const WELL_KNOWN: Record<
 // The loose patterns differ between header name (`+`) and header value
 // (`*`); CEL is the source of truth here, not protovalidate-go's shared
 // loose regex.
-const headerNameStrictPattern = "^:?[0-9a-zA-Z!#$%&'*+-.^_|~`]+$";
+const headerNameStrictPattern = "^:?[0-9a-zA-Z!#$%&'*+.^_|~`-]+$";
 const headerNameLoosePattern = "^[^\\x00\\x0A\\x0D]+$";
 const headerValueStrictPattern = "^[^\\x00-\\x08\\x0A-\\x1F\\x7F]*$";
 const headerValueLoosePattern = "^[^\\x00\\x0A\\x0D]*$";

@@ -404,6 +404,7 @@ void suite("native string rules", () => {
       diff(s, create(s, { v: "Content-Type" }));
       diff(s, create(s, { v: ":authority" }));
       diff(s, create(s, { v: "bad name" })); // space not allowed
+      diff(s, create(s, { v: "foo,bar" })); // comma not allowed
       diff(s, create(s, { v: "bad\u0000name" }));
     });
 
