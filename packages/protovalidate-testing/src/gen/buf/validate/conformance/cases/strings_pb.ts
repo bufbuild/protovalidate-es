@@ -25,7 +25,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file buf/validate/conformance/cases/strings.proto.
  */
 export const file_buf_validate_conformance_cases_strings: GenFile = /*@__PURE__*/
-  fileDesc("CixidWYvdmFsaWRhdGUvY29uZm9ybWFuY2UvY2FzZXMvc3RyaW5ncy5wcm90bxIeYnVmLnZhbGlkYXRlLmNvbmZvcm1hbmNlLmNhc2VzIhkKClN0cmluZ05vbmUSCwoDdmFsGAEgASgJIiYKC1N0cmluZ0NvbnN0EhcKA3ZhbBgBIAEoCUIKukgHcgUKA2ZvbyIoCghTdHJpbmdJbhIcCgN2YWwYASABKAlCD7pIDHIKUgNiYXJSA2JheiItCgtTdHJpbmdOb3RJbhIeCgN2YWwYASABKAlCEbpIDnIMWgRmaXp6WgRidXp6IiIKCVN0cmluZ0xlbhIVCgN2YWwYASABKAlCCLpIBXIDmAEDIiQKDFN0cmluZ01pbkxlbhIUCgN2YWwYASABKAlCB7pIBHICEAMiJAoMU3RyaW5nTWF4TGVuEhQKA3ZhbBgBIAEoCUIHukgEcgIYBSIpCg9TdHJpbmdNaW5NYXhMZW4SFgoDdmFsGAEgASgJQgm6SAZyBBADGAUiLgoUU3RyaW5nRXF1YWxNaW5NYXhMZW4SFgoDdmFsGAEgASgJQgm6SAZyBBAFGAUiJwoOU3RyaW5nTGVuQnl0ZXMSFQoDdmFsGAEgASgJQgi6SAVyA6ABBCImCg5TdHJpbmdNaW5CeXRlcxIUCgN2YWwYASABKAlCB7pIBHICIAQiJgoOU3RyaW5nTWF4Qnl0ZXMSFAoDdmFsGAEgASgJQge6SARyAigIIisKEVN0cmluZ01pbk1heEJ5dGVzEhYKA3ZhbBgBIAEoCUIJukgGcgQgBCgIIjAKFlN0cmluZ0VxdWFsTWluTWF4Qnl0ZXMSFgoDdmFsGAEgASgJQgm6SAZyBCAEKAQiNAoNU3RyaW5nUGF0dGVybhIjCgN2YWwYASABKAlCFrpIE3IRMg8oP2kpXlthLXowLTldKyQiNAoUU3RyaW5nUGF0dGVybkVzY2FwZXMSHAoDdmFsGAEgASgJQg+6SAxyCjIIXCogXFwgXHciJwoMU3RyaW5nUHJlZml4EhcKA3ZhbBgBIAEoCUIKukgHcgU6A2ZvbyIpCg5TdHJpbmdDb250YWlucxIXCgN2YWwYASABKAlCCrpIB3IFSgNiYXIiLQoRU3RyaW5nTm90Q29udGFpbnMSGAoDdmFsGAEgASgJQgu6SAhyBroBA2JhciInCgxTdHJpbmdTdWZmaXgSFwoDdmFsGAEgASgJQgq6SAdyBUIDYmF6IiMKC1N0cmluZ0VtYWlsEhQKA3ZhbBgBIAEoCUIHukgEcgJgASImCg5TdHJpbmdOb3RFbWFpbBIUCgN2YWwYASABKAlCB7pIBHICYAAiJgoNU3RyaW5nQWRkcmVzcxIVCgN2YWwYASABKAlCCLpIBXIDqAEBIikKEFN0cmluZ05vdEFkZHJlc3MSFQoDdmFsGAEgASgJQgi6SAVyA6gBACImCg5TdHJpbmdIb3N0bmFtZRIUCgN2YWwYASABKAlCB7pIBHICaAEiKQoRU3RyaW5nTm90SG9zdG5hbWUSFAoDdmFsGAEgASgJQge6SARyAmgAIiAKCFN0cmluZ0lQEhQKA3ZhbBgBIAEoCUIHukgEcgJwASIjCgtTdHJpbmdOb3RJUBIUCgN2YWwYASABKAlCB7pIBHICcAAiIgoKU3RyaW5nSVB2NBIUCgN2YWwYASABKAlCB7pIBHICeAEiJQoNU3RyaW5nTm90SVB2NBIUCgN2YWwYASABKAlCB7pIBHICeAAiIwoKU3RyaW5nSVB2NhIVCgN2YWwYASABKAlCCLpIBXIDgAEBIiYKDVN0cmluZ05vdElQdjYSFQoDdmFsGAEgASgJQgi6SAVyA4ABACIuChVTdHJpbmdJUFdpdGhQcmVmaXhMZW4SFQoDdmFsGAEgASgJQgi6SAVyA9ABASIxChhTdHJpbmdOb3RJUFdpdGhQcmVmaXhMZW4SFQoDdmFsGAEgASgJQgi6SAVyA9ABACIwChdTdHJpbmdJUHY0V2l0aFByZWZpeExlbhIVCgN2YWwYASABKAlCCLpIBXID2AEBIjMKGlN0cmluZ05vdElQdjRXaXRoUHJlZml4TGVuEhUKA3ZhbBgBIAEoCUIIukgFcgPYAQAiMAoXU3RyaW5nSVB2NldpdGhQcmVmaXhMZW4SFQoDdmFsGAEgASgJQgi6SAVyA+ABASIzChpTdHJpbmdOb3RJUHY2V2l0aFByZWZpeExlbhIVCgN2YWwYASABKAlCCLpIBXID4AEAIicKDlN0cmluZ0lQUHJlZml4EhUKA3ZhbBgBIAEoCUIIukgFcgPoAQEiKgoRU3RyaW5nTm90SVBQcmVmaXgSFQoDdmFsGAEgASgJQgi6SAVyA+gBACIpChBTdHJpbmdJUHY0UHJlZml4EhUKA3ZhbBgBIAEoCUIIukgFcgPwAQEiLAoTU3RyaW5nTm90SVB2NFByZWZpeBIVCgN2YWwYASABKAlCCLpIBXID8AEAIikKEFN0cmluZ0lQdjZQcmVmaXgSFQoDdmFsGAEgASgJQgi6SAVyA/gBASIsChNTdHJpbmdOb3RJUHY2UHJlZml4EhUKA3ZhbBgBIAEoCUIIukgFcgP4AQAiIgoJU3RyaW5nVVJJEhUKA3ZhbBgBIAEoCUIIukgFcgOIAQEiJQoMU3RyaW5nTm90VVJJEhUKA3ZhbBgBIAEoCUIIukgFcgOIAQAiJQoMU3RyaW5nVVJJUmVmEhUKA3ZhbBgBIAEoCUIIukgFcgOQAQEiKAoPU3RyaW5nTm90VVJJUmVmEhUKA3ZhbBgBIAEoCUIIukgFcgOQAQAiIwoKU3RyaW5nVVVJRBIVCgN2YWwYASABKAlCCLpIBXIDsAEBIiYKDVN0cmluZ05vdFVVSUQSFQoDdmFsGAEgASgJQgi6SAVyA7ABACIkCgtTdHJpbmdUVVVJRBIVCgN2YWwYASABKAlCCLpIBXIDiAIBIicKDlN0cmluZ05vdFRVVUlEEhUKA3ZhbBgBIAEoCUIIukgFcgOIAgAiIwoKU3RyaW5nVUxJRBIVCgN2YWwYASABKAlCCLpIBXIDmAIBIiYKDVN0cmluZ05vdFVMSUQSFQoDdmFsGAEgASgJQgi6SAVyA5gCACIsChBTdHJpbmdVTElESWdub3JlEhgKA3ZhbBgBIAEoCUILukgI2AEBcgOYAgEiLQoUU3RyaW5nSHR0cEhlYWRlck5hbWUSFQoDdmFsGAEgASgJQgi6SAVyA8ABASIuChVTdHJpbmdIdHRwSGVhZGVyVmFsdWUSFQoDdmFsGAEgASgJQgi6SAVyA8ABAiI1ChlTdHJpbmdIdHRwSGVhZGVyTmFtZUxvb3NlEhgKA3ZhbBgBIAEoCUILukgIcgbIAQDAAQEiNgoaU3RyaW5nSHR0cEhlYWRlclZhbHVlTG9vc2USGAoDdmFsGAEgASgJQgu6SAhyBsgBAMABAiIsChBTdHJpbmdVVUlESWdub3JlEhgKA3ZhbBgBIAEoCUILukgI2AEBcgOwAQEiMgoNU3RyaW5nSW5PbmVvZhIaCgNiYXIYASABKAlCC7pICHIGUgFhUgFiSABCBQoDZm9vIioKEVN0cmluZ0hvc3RBbmRQb3J0EhUKA3ZhbBgBIAEoCUIIukgFcgOAAgEinwEKGVN0cmluZ0hvc3RBbmRPcHRpb25hbFBvcnQSgQEKA3ZhbBgBIAEoCUJ0ukhxugFuCiJzdHJpbmcuaG9zdF9hbmRfcG9ydC5vcHRpb25hbF9wb3J0Ei12YWx1ZSBtdXN0IGJlIGEgaG9zdCBhbmQgKG9wdGlvbmFsKSBwb3J0IHBhaXIaGXRoaXMuaXNIb3N0QW5kUG9ydChmYWxzZSkiKgoRU3RyaW5nUHJvdG9idWZGUU4SFQoDdmFsGAEgASgJQgi6SAVyA6gCASItChRTdHJpbmdQcm90b2J1ZkRvdEZRThIVCgN2YWwYASABKAlCCLpIBXIDsAIBIikKDVN0cmluZ0V4YW1wbGUSGAoDdmFsGAEgASgJQgu6SAhyBpICA2Zvb2IGcHJvdG8z", [file_buf_validate_validate]);
+  fileDesc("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", [file_buf_validate_validate]);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNone
@@ -300,6 +300,23 @@ export const StringPatternEscapesSchema: GenMessage<StringPatternEscapes> = /*@_
   messageDesc(file_buf_validate_conformance_cases_strings, 15);
 
 /**
+ * @generated from message buf.validate.conformance.cases.StringPatternUnanchored
+ */
+export type StringPatternUnanchored = Message<"buf.validate.conformance.cases.StringPatternUnanchored"> & {
+  /**
+   * @generated from field: string val = 1;
+   */
+  val: string;
+};
+
+/**
+ * Describes the message buf.validate.conformance.cases.StringPatternUnanchored.
+ * Use `create(StringPatternUnanchoredSchema)` to create a new message.
+ */
+export const StringPatternUnanchoredSchema: GenMessage<StringPatternUnanchored> = /*@__PURE__*/
+  messageDesc(file_buf_validate_conformance_cases_strings, 16);
+
+/**
  * @generated from message buf.validate.conformance.cases.StringPrefix
  */
 export type StringPrefix = Message<"buf.validate.conformance.cases.StringPrefix"> & {
@@ -314,7 +331,7 @@ export type StringPrefix = Message<"buf.validate.conformance.cases.StringPrefix"
  * Use `create(StringPrefixSchema)` to create a new message.
  */
 export const StringPrefixSchema: GenMessage<StringPrefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 16);
+  messageDesc(file_buf_validate_conformance_cases_strings, 17);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringContains
@@ -331,7 +348,7 @@ export type StringContains = Message<"buf.validate.conformance.cases.StringConta
  * Use `create(StringContainsSchema)` to create a new message.
  */
 export const StringContainsSchema: GenMessage<StringContains> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 17);
+  messageDesc(file_buf_validate_conformance_cases_strings, 18);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotContains
@@ -348,7 +365,7 @@ export type StringNotContains = Message<"buf.validate.conformance.cases.StringNo
  * Use `create(StringNotContainsSchema)` to create a new message.
  */
 export const StringNotContainsSchema: GenMessage<StringNotContains> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 18);
+  messageDesc(file_buf_validate_conformance_cases_strings, 19);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringSuffix
@@ -365,7 +382,7 @@ export type StringSuffix = Message<"buf.validate.conformance.cases.StringSuffix"
  * Use `create(StringSuffixSchema)` to create a new message.
  */
 export const StringSuffixSchema: GenMessage<StringSuffix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 19);
+  messageDesc(file_buf_validate_conformance_cases_strings, 20);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringEmail
@@ -382,7 +399,7 @@ export type StringEmail = Message<"buf.validate.conformance.cases.StringEmail"> 
  * Use `create(StringEmailSchema)` to create a new message.
  */
 export const StringEmailSchema: GenMessage<StringEmail> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 20);
+  messageDesc(file_buf_validate_conformance_cases_strings, 21);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotEmail
@@ -399,7 +416,7 @@ export type StringNotEmail = Message<"buf.validate.conformance.cases.StringNotEm
  * Use `create(StringNotEmailSchema)` to create a new message.
  */
 export const StringNotEmailSchema: GenMessage<StringNotEmail> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 21);
+  messageDesc(file_buf_validate_conformance_cases_strings, 22);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringAddress
@@ -416,7 +433,7 @@ export type StringAddress = Message<"buf.validate.conformance.cases.StringAddres
  * Use `create(StringAddressSchema)` to create a new message.
  */
 export const StringAddressSchema: GenMessage<StringAddress> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 22);
+  messageDesc(file_buf_validate_conformance_cases_strings, 23);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotAddress
@@ -433,7 +450,7 @@ export type StringNotAddress = Message<"buf.validate.conformance.cases.StringNot
  * Use `create(StringNotAddressSchema)` to create a new message.
  */
 export const StringNotAddressSchema: GenMessage<StringNotAddress> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 23);
+  messageDesc(file_buf_validate_conformance_cases_strings, 24);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringHostname
@@ -450,7 +467,7 @@ export type StringHostname = Message<"buf.validate.conformance.cases.StringHostn
  * Use `create(StringHostnameSchema)` to create a new message.
  */
 export const StringHostnameSchema: GenMessage<StringHostname> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 24);
+  messageDesc(file_buf_validate_conformance_cases_strings, 25);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotHostname
@@ -467,7 +484,7 @@ export type StringNotHostname = Message<"buf.validate.conformance.cases.StringNo
  * Use `create(StringNotHostnameSchema)` to create a new message.
  */
 export const StringNotHostnameSchema: GenMessage<StringNotHostname> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 25);
+  messageDesc(file_buf_validate_conformance_cases_strings, 26);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIP
@@ -484,7 +501,7 @@ export type StringIP = Message<"buf.validate.conformance.cases.StringIP"> & {
  * Use `create(StringIPSchema)` to create a new message.
  */
 export const StringIPSchema: GenMessage<StringIP> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 26);
+  messageDesc(file_buf_validate_conformance_cases_strings, 27);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIP
@@ -501,7 +518,7 @@ export type StringNotIP = Message<"buf.validate.conformance.cases.StringNotIP"> 
  * Use `create(StringNotIPSchema)` to create a new message.
  */
 export const StringNotIPSchema: GenMessage<StringNotIP> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 27);
+  messageDesc(file_buf_validate_conformance_cases_strings, 28);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPv4
@@ -518,7 +535,7 @@ export type StringIPv4 = Message<"buf.validate.conformance.cases.StringIPv4"> & 
  * Use `create(StringIPv4Schema)` to create a new message.
  */
 export const StringIPv4Schema: GenMessage<StringIPv4> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 28);
+  messageDesc(file_buf_validate_conformance_cases_strings, 29);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPv4
@@ -535,7 +552,7 @@ export type StringNotIPv4 = Message<"buf.validate.conformance.cases.StringNotIPv
  * Use `create(StringNotIPv4Schema)` to create a new message.
  */
 export const StringNotIPv4Schema: GenMessage<StringNotIPv4> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 29);
+  messageDesc(file_buf_validate_conformance_cases_strings, 30);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPv6
@@ -552,7 +569,7 @@ export type StringIPv6 = Message<"buf.validate.conformance.cases.StringIPv6"> & 
  * Use `create(StringIPv6Schema)` to create a new message.
  */
 export const StringIPv6Schema: GenMessage<StringIPv6> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 30);
+  messageDesc(file_buf_validate_conformance_cases_strings, 31);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPv6
@@ -569,7 +586,7 @@ export type StringNotIPv6 = Message<"buf.validate.conformance.cases.StringNotIPv
  * Use `create(StringNotIPv6Schema)` to create a new message.
  */
 export const StringNotIPv6Schema: GenMessage<StringNotIPv6> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 31);
+  messageDesc(file_buf_validate_conformance_cases_strings, 32);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPWithPrefixLen
@@ -586,7 +603,7 @@ export type StringIPWithPrefixLen = Message<"buf.validate.conformance.cases.Stri
  * Use `create(StringIPWithPrefixLenSchema)` to create a new message.
  */
 export const StringIPWithPrefixLenSchema: GenMessage<StringIPWithPrefixLen> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 32);
+  messageDesc(file_buf_validate_conformance_cases_strings, 33);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPWithPrefixLen
@@ -603,7 +620,7 @@ export type StringNotIPWithPrefixLen = Message<"buf.validate.conformance.cases.S
  * Use `create(StringNotIPWithPrefixLenSchema)` to create a new message.
  */
 export const StringNotIPWithPrefixLenSchema: GenMessage<StringNotIPWithPrefixLen> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 33);
+  messageDesc(file_buf_validate_conformance_cases_strings, 34);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPv4WithPrefixLen
@@ -620,7 +637,7 @@ export type StringIPv4WithPrefixLen = Message<"buf.validate.conformance.cases.St
  * Use `create(StringIPv4WithPrefixLenSchema)` to create a new message.
  */
 export const StringIPv4WithPrefixLenSchema: GenMessage<StringIPv4WithPrefixLen> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 34);
+  messageDesc(file_buf_validate_conformance_cases_strings, 35);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPv4WithPrefixLen
@@ -637,7 +654,7 @@ export type StringNotIPv4WithPrefixLen = Message<"buf.validate.conformance.cases
  * Use `create(StringNotIPv4WithPrefixLenSchema)` to create a new message.
  */
 export const StringNotIPv4WithPrefixLenSchema: GenMessage<StringNotIPv4WithPrefixLen> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 35);
+  messageDesc(file_buf_validate_conformance_cases_strings, 36);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPv6WithPrefixLen
@@ -654,7 +671,7 @@ export type StringIPv6WithPrefixLen = Message<"buf.validate.conformance.cases.St
  * Use `create(StringIPv6WithPrefixLenSchema)` to create a new message.
  */
 export const StringIPv6WithPrefixLenSchema: GenMessage<StringIPv6WithPrefixLen> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 36);
+  messageDesc(file_buf_validate_conformance_cases_strings, 37);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPv6WithPrefixLen
@@ -671,7 +688,7 @@ export type StringNotIPv6WithPrefixLen = Message<"buf.validate.conformance.cases
  * Use `create(StringNotIPv6WithPrefixLenSchema)` to create a new message.
  */
 export const StringNotIPv6WithPrefixLenSchema: GenMessage<StringNotIPv6WithPrefixLen> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 37);
+  messageDesc(file_buf_validate_conformance_cases_strings, 38);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPPrefix
@@ -688,7 +705,7 @@ export type StringIPPrefix = Message<"buf.validate.conformance.cases.StringIPPre
  * Use `create(StringIPPrefixSchema)` to create a new message.
  */
 export const StringIPPrefixSchema: GenMessage<StringIPPrefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 38);
+  messageDesc(file_buf_validate_conformance_cases_strings, 39);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPPrefix
@@ -705,7 +722,7 @@ export type StringNotIPPrefix = Message<"buf.validate.conformance.cases.StringNo
  * Use `create(StringNotIPPrefixSchema)` to create a new message.
  */
 export const StringNotIPPrefixSchema: GenMessage<StringNotIPPrefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 39);
+  messageDesc(file_buf_validate_conformance_cases_strings, 40);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPv4Prefix
@@ -722,7 +739,7 @@ export type StringIPv4Prefix = Message<"buf.validate.conformance.cases.StringIPv
  * Use `create(StringIPv4PrefixSchema)` to create a new message.
  */
 export const StringIPv4PrefixSchema: GenMessage<StringIPv4Prefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 40);
+  messageDesc(file_buf_validate_conformance_cases_strings, 41);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPv4Prefix
@@ -739,7 +756,7 @@ export type StringNotIPv4Prefix = Message<"buf.validate.conformance.cases.String
  * Use `create(StringNotIPv4PrefixSchema)` to create a new message.
  */
 export const StringNotIPv4PrefixSchema: GenMessage<StringNotIPv4Prefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 41);
+  messageDesc(file_buf_validate_conformance_cases_strings, 42);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringIPv6Prefix
@@ -756,7 +773,7 @@ export type StringIPv6Prefix = Message<"buf.validate.conformance.cases.StringIPv
  * Use `create(StringIPv6PrefixSchema)` to create a new message.
  */
 export const StringIPv6PrefixSchema: GenMessage<StringIPv6Prefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 42);
+  messageDesc(file_buf_validate_conformance_cases_strings, 43);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotIPv6Prefix
@@ -773,7 +790,7 @@ export type StringNotIPv6Prefix = Message<"buf.validate.conformance.cases.String
  * Use `create(StringNotIPv6PrefixSchema)` to create a new message.
  */
 export const StringNotIPv6PrefixSchema: GenMessage<StringNotIPv6Prefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 43);
+  messageDesc(file_buf_validate_conformance_cases_strings, 44);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringURI
@@ -790,7 +807,7 @@ export type StringURI = Message<"buf.validate.conformance.cases.StringURI"> & {
  * Use `create(StringURISchema)` to create a new message.
  */
 export const StringURISchema: GenMessage<StringURI> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 44);
+  messageDesc(file_buf_validate_conformance_cases_strings, 45);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotURI
@@ -807,7 +824,7 @@ export type StringNotURI = Message<"buf.validate.conformance.cases.StringNotURI"
  * Use `create(StringNotURISchema)` to create a new message.
  */
 export const StringNotURISchema: GenMessage<StringNotURI> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 45);
+  messageDesc(file_buf_validate_conformance_cases_strings, 46);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringURIRef
@@ -824,7 +841,7 @@ export type StringURIRef = Message<"buf.validate.conformance.cases.StringURIRef"
  * Use `create(StringURIRefSchema)` to create a new message.
  */
 export const StringURIRefSchema: GenMessage<StringURIRef> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 46);
+  messageDesc(file_buf_validate_conformance_cases_strings, 47);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotURIRef
@@ -841,7 +858,7 @@ export type StringNotURIRef = Message<"buf.validate.conformance.cases.StringNotU
  * Use `create(StringNotURIRefSchema)` to create a new message.
  */
 export const StringNotURIRefSchema: GenMessage<StringNotURIRef> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 47);
+  messageDesc(file_buf_validate_conformance_cases_strings, 48);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringUUID
@@ -858,7 +875,7 @@ export type StringUUID = Message<"buf.validate.conformance.cases.StringUUID"> & 
  * Use `create(StringUUIDSchema)` to create a new message.
  */
 export const StringUUIDSchema: GenMessage<StringUUID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 48);
+  messageDesc(file_buf_validate_conformance_cases_strings, 49);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotUUID
@@ -875,7 +892,7 @@ export type StringNotUUID = Message<"buf.validate.conformance.cases.StringNotUUI
  * Use `create(StringNotUUIDSchema)` to create a new message.
  */
 export const StringNotUUIDSchema: GenMessage<StringNotUUID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 49);
+  messageDesc(file_buf_validate_conformance_cases_strings, 50);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringTUUID
@@ -892,7 +909,7 @@ export type StringTUUID = Message<"buf.validate.conformance.cases.StringTUUID"> 
  * Use `create(StringTUUIDSchema)` to create a new message.
  */
 export const StringTUUIDSchema: GenMessage<StringTUUID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 50);
+  messageDesc(file_buf_validate_conformance_cases_strings, 51);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotTUUID
@@ -909,7 +926,7 @@ export type StringNotTUUID = Message<"buf.validate.conformance.cases.StringNotTU
  * Use `create(StringNotTUUIDSchema)` to create a new message.
  */
 export const StringNotTUUIDSchema: GenMessage<StringNotTUUID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 51);
+  messageDesc(file_buf_validate_conformance_cases_strings, 52);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringULID
@@ -926,7 +943,7 @@ export type StringULID = Message<"buf.validate.conformance.cases.StringULID"> & 
  * Use `create(StringULIDSchema)` to create a new message.
  */
 export const StringULIDSchema: GenMessage<StringULID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 52);
+  messageDesc(file_buf_validate_conformance_cases_strings, 53);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringNotULID
@@ -943,7 +960,7 @@ export type StringNotULID = Message<"buf.validate.conformance.cases.StringNotULI
  * Use `create(StringNotULIDSchema)` to create a new message.
  */
 export const StringNotULIDSchema: GenMessage<StringNotULID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 53);
+  messageDesc(file_buf_validate_conformance_cases_strings, 54);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringULIDIgnore
@@ -960,7 +977,7 @@ export type StringULIDIgnore = Message<"buf.validate.conformance.cases.StringULI
  * Use `create(StringULIDIgnoreSchema)` to create a new message.
  */
 export const StringULIDIgnoreSchema: GenMessage<StringULIDIgnore> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 54);
+  messageDesc(file_buf_validate_conformance_cases_strings, 55);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringHttpHeaderName
@@ -977,7 +994,7 @@ export type StringHttpHeaderName = Message<"buf.validate.conformance.cases.Strin
  * Use `create(StringHttpHeaderNameSchema)` to create a new message.
  */
 export const StringHttpHeaderNameSchema: GenMessage<StringHttpHeaderName> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 55);
+  messageDesc(file_buf_validate_conformance_cases_strings, 56);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringHttpHeaderValue
@@ -994,7 +1011,7 @@ export type StringHttpHeaderValue = Message<"buf.validate.conformance.cases.Stri
  * Use `create(StringHttpHeaderValueSchema)` to create a new message.
  */
 export const StringHttpHeaderValueSchema: GenMessage<StringHttpHeaderValue> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 56);
+  messageDesc(file_buf_validate_conformance_cases_strings, 57);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringHttpHeaderNameLoose
@@ -1011,7 +1028,7 @@ export type StringHttpHeaderNameLoose = Message<"buf.validate.conformance.cases.
  * Use `create(StringHttpHeaderNameLooseSchema)` to create a new message.
  */
 export const StringHttpHeaderNameLooseSchema: GenMessage<StringHttpHeaderNameLoose> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 57);
+  messageDesc(file_buf_validate_conformance_cases_strings, 58);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringHttpHeaderValueLoose
@@ -1028,7 +1045,7 @@ export type StringHttpHeaderValueLoose = Message<"buf.validate.conformance.cases
  * Use `create(StringHttpHeaderValueLooseSchema)` to create a new message.
  */
 export const StringHttpHeaderValueLooseSchema: GenMessage<StringHttpHeaderValueLoose> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 58);
+  messageDesc(file_buf_validate_conformance_cases_strings, 59);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringUUIDIgnore
@@ -1045,7 +1062,7 @@ export type StringUUIDIgnore = Message<"buf.validate.conformance.cases.StringUUI
  * Use `create(StringUUIDIgnoreSchema)` to create a new message.
  */
 export const StringUUIDIgnoreSchema: GenMessage<StringUUIDIgnore> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 59);
+  messageDesc(file_buf_validate_conformance_cases_strings, 60);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringInOneof
@@ -1068,7 +1085,7 @@ export type StringInOneof = Message<"buf.validate.conformance.cases.StringInOneo
  * Use `create(StringInOneofSchema)` to create a new message.
  */
 export const StringInOneofSchema: GenMessage<StringInOneof> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 60);
+  messageDesc(file_buf_validate_conformance_cases_strings, 61);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringHostAndPort
@@ -1085,7 +1102,7 @@ export type StringHostAndPort = Message<"buf.validate.conformance.cases.StringHo
  * Use `create(StringHostAndPortSchema)` to create a new message.
  */
 export const StringHostAndPortSchema: GenMessage<StringHostAndPort> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 61);
+  messageDesc(file_buf_validate_conformance_cases_strings, 62);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringHostAndOptionalPort
@@ -1102,7 +1119,7 @@ export type StringHostAndOptionalPort = Message<"buf.validate.conformance.cases.
  * Use `create(StringHostAndOptionalPortSchema)` to create a new message.
  */
 export const StringHostAndOptionalPortSchema: GenMessage<StringHostAndOptionalPort> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 62);
+  messageDesc(file_buf_validate_conformance_cases_strings, 63);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringProtobufFQN
@@ -1119,7 +1136,7 @@ export type StringProtobufFQN = Message<"buf.validate.conformance.cases.StringPr
  * Use `create(StringProtobufFQNSchema)` to create a new message.
  */
 export const StringProtobufFQNSchema: GenMessage<StringProtobufFQN> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 63);
+  messageDesc(file_buf_validate_conformance_cases_strings, 64);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringProtobufDotFQN
@@ -1136,7 +1153,7 @@ export type StringProtobufDotFQN = Message<"buf.validate.conformance.cases.Strin
  * Use `create(StringProtobufDotFQNSchema)` to create a new message.
  */
 export const StringProtobufDotFQNSchema: GenMessage<StringProtobufDotFQN> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 64);
+  messageDesc(file_buf_validate_conformance_cases_strings, 65);
 
 /**
  * @generated from message buf.validate.conformance.cases.StringExample
@@ -1153,5 +1170,5 @@ export type StringExample = Message<"buf.validate.conformance.cases.StringExampl
  * Use `create(StringExampleSchema)` to create a new message.
  */
 export const StringExampleSchema: GenMessage<StringExample> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_strings, 65);
+  messageDesc(file_buf_validate_conformance_cases_strings, 66);
 

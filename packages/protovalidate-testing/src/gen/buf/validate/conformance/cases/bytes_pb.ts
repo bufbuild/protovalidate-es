@@ -25,7 +25,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file buf/validate/conformance/cases/bytes.proto.
  */
 export const file_buf_validate_conformance_cases_bytes: GenFile = /*@__PURE__*/
-  fileDesc("CipidWYvdmFsaWRhdGUvY29uZm9ybWFuY2UvY2FzZXMvYnl0ZXMucHJvdG8SHmJ1Zi52YWxpZGF0ZS5jb25mb3JtYW5jZS5jYXNlcyIYCglCeXRlc05vbmUSCwoDdmFsGAEgASgMIiUKCkJ5dGVzQ29uc3QSFwoDdmFsGAEgASgMQgq6SAd6BQoDZm9vIicKB0J5dGVzSW4SHAoDdmFsGAEgASgMQg+6SAx6CkIDYmFyQgNiYXoiLAoKQnl0ZXNOb3RJbhIeCgN2YWwYASABKAxCEbpIDnoMSgRmaXp6SgRidXp6IiAKCEJ5dGVzTGVuEhQKA3ZhbBgBIAEoDEIHukgEegJoAyIjCgtCeXRlc01pbkxlbhIUCgN2YWwYASABKAxCB7pIBHoCEAMiIwoLQnl0ZXNNYXhMZW4SFAoDdmFsGAEgASgMQge6SAR6AhgFIigKDkJ5dGVzTWluTWF4TGVuEhYKA3ZhbBgBIAEoDEIJukgGegQQAxgFIi0KE0J5dGVzRXF1YWxNaW5NYXhMZW4SFgoDdmFsGAEgASgMQgm6SAZ6BBAFGAUiMgoMQnl0ZXNQYXR0ZXJuEiIKA3ZhbBgBIAEoDEIVukgSehAiDl5bXHgwMC1ceDdGXSskIiQKC0J5dGVzUHJlZml4EhUKA3ZhbBgBIAEoDEIIukgFegMqAZkiKAoNQnl0ZXNDb250YWlucxIXCgN2YWwYASABKAxCCrpIB3oFOgNiYXIiJwoLQnl0ZXNTdWZmaXgSGAoDdmFsGAEgASgMQgu6SAh6BjIEYnV6eiIfCgdCeXRlc0lQEhQKA3ZhbBgBIAEoDEIHukgEegJQASIiCgpCeXRlc05vdElQEhQKA3ZhbBgBIAEoDEIHukgEegJQACIhCglCeXRlc0lQdjQSFAoDdmFsGAEgASgMQge6SAR6AlgBIiQKDEJ5dGVzTm90SVB2NBIUCgN2YWwYASABKAxCB7pIBHoCWAAiIQoJQnl0ZXNJUHY2EhQKA3ZhbBgBIAEoDEIHukgEegJgASIkCgxCeXRlc05vdElQdjYSFAoDdmFsGAEgASgMQge6SAR6AmAAIioKD0J5dGVzSVB2Nklnbm9yZRIXCgN2YWwYASABKAxCCrpIB9gBAXoCYAEiIQoJQnl0ZXNVVUlEEhQKA3ZhbBgBIAEoDEIHukgEegJ4ASIkCgxCeXRlc05vdFVVSUQSFAoDdmFsGAEgASgMQge6SAR6AngAIioKD0J5dGVzVVVJRElnbm9yZRIXCgN2YWwYASABKAxCCrpIB9gBAXoCeAEiJQoMQnl0ZXNFeGFtcGxlEhUKA3ZhbBgBIAEoDEIIukgFegNyAZliBnByb3RvMw", [file_buf_validate_validate]);
+  fileDesc("CipidWYvdmFsaWRhdGUvY29uZm9ybWFuY2UvY2FzZXMvYnl0ZXMucHJvdG8SHmJ1Zi52YWxpZGF0ZS5jb25mb3JtYW5jZS5jYXNlcyIYCglCeXRlc05vbmUSCwoDdmFsGAEgASgMIiUKCkJ5dGVzQ29uc3QSFwoDdmFsGAEgASgMQgq6SAd6BQoDZm9vIicKB0J5dGVzSW4SHAoDdmFsGAEgASgMQg+6SAx6CkIDYmFyQgNiYXoiLAoKQnl0ZXNOb3RJbhIeCgN2YWwYASABKAxCEbpIDnoMSgRmaXp6SgRidXp6IiAKCEJ5dGVzTGVuEhQKA3ZhbBgBIAEoDEIHukgEegJoAyIjCgtCeXRlc01pbkxlbhIUCgN2YWwYASABKAxCB7pIBHoCEAMiIwoLQnl0ZXNNYXhMZW4SFAoDdmFsGAEgASgMQge6SAR6AhgFIigKDkJ5dGVzTWluTWF4TGVuEhYKA3ZhbBgBIAEoDEIJukgGegQQAxgFIi0KE0J5dGVzRXF1YWxNaW5NYXhMZW4SFgoDdmFsGAEgASgMQgm6SAZ6BBAFGAUiMgoMQnl0ZXNQYXR0ZXJuEiIKA3ZhbBgBIAEoDEIVukgSehAiDl5bXHgwMC1ceDdGXSskIjAKFkJ5dGVzUGF0dGVyblVuYW5jaG9yZWQSFgoDdmFsGAEgASgMQgm6SAZ6BCICXFMiJAoLQnl0ZXNQcmVmaXgSFQoDdmFsGAEgASgMQgi6SAV6AyoBmSIoCg1CeXRlc0NvbnRhaW5zEhcKA3ZhbBgBIAEoDEIKukgHegU6A2JhciInCgtCeXRlc1N1ZmZpeBIYCgN2YWwYASABKAxCC7pICHoGMgRidXp6Ih8KB0J5dGVzSVASFAoDdmFsGAEgASgMQge6SAR6AlABIiIKCkJ5dGVzTm90SVASFAoDdmFsGAEgASgMQge6SAR6AlAAIiEKCUJ5dGVzSVB2NBIUCgN2YWwYASABKAxCB7pIBHoCWAEiJAoMQnl0ZXNOb3RJUHY0EhQKA3ZhbBgBIAEoDEIHukgEegJYACIhCglCeXRlc0lQdjYSFAoDdmFsGAEgASgMQge6SAR6AmABIiQKDEJ5dGVzTm90SVB2NhIUCgN2YWwYASABKAxCB7pIBHoCYAAiKgoPQnl0ZXNJUHY2SWdub3JlEhcKA3ZhbBgBIAEoDEIKukgH2AEBegJgASIhCglCeXRlc1VVSUQSFAoDdmFsGAEgASgMQge6SAR6AngBIiQKDEJ5dGVzTm90VVVJRBIUCgN2YWwYASABKAxCB7pIBHoCeAAiKgoPQnl0ZXNVVUlESWdub3JlEhcKA3ZhbBgBIAEoDEIKukgH2AEBegJ4ASIlCgxCeXRlc0V4YW1wbGUSFQoDdmFsGAEgASgMQgi6SAV6A3IBmWIGcHJvdG8z", [file_buf_validate_validate]);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesNone
@@ -198,6 +198,23 @@ export const BytesPatternSchema: GenMessage<BytesPattern> = /*@__PURE__*/
   messageDesc(file_buf_validate_conformance_cases_bytes, 9);
 
 /**
+ * @generated from message buf.validate.conformance.cases.BytesPatternUnanchored
+ */
+export type BytesPatternUnanchored = Message<"buf.validate.conformance.cases.BytesPatternUnanchored"> & {
+  /**
+   * @generated from field: bytes val = 1;
+   */
+  val: Uint8Array;
+};
+
+/**
+ * Describes the message buf.validate.conformance.cases.BytesPatternUnanchored.
+ * Use `create(BytesPatternUnanchoredSchema)` to create a new message.
+ */
+export const BytesPatternUnanchoredSchema: GenMessage<BytesPatternUnanchored> = /*@__PURE__*/
+  messageDesc(file_buf_validate_conformance_cases_bytes, 10);
+
+/**
  * @generated from message buf.validate.conformance.cases.BytesPrefix
  */
 export type BytesPrefix = Message<"buf.validate.conformance.cases.BytesPrefix"> & {
@@ -212,7 +229,7 @@ export type BytesPrefix = Message<"buf.validate.conformance.cases.BytesPrefix"> 
  * Use `create(BytesPrefixSchema)` to create a new message.
  */
 export const BytesPrefixSchema: GenMessage<BytesPrefix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 10);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 11);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesContains
@@ -229,7 +246,7 @@ export type BytesContains = Message<"buf.validate.conformance.cases.BytesContain
  * Use `create(BytesContainsSchema)` to create a new message.
  */
 export const BytesContainsSchema: GenMessage<BytesContains> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 11);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 12);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesSuffix
@@ -246,7 +263,7 @@ export type BytesSuffix = Message<"buf.validate.conformance.cases.BytesSuffix"> 
  * Use `create(BytesSuffixSchema)` to create a new message.
  */
 export const BytesSuffixSchema: GenMessage<BytesSuffix> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 12);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 13);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesIP
@@ -263,7 +280,7 @@ export type BytesIP = Message<"buf.validate.conformance.cases.BytesIP"> & {
  * Use `create(BytesIPSchema)` to create a new message.
  */
 export const BytesIPSchema: GenMessage<BytesIP> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 13);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 14);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesNotIP
@@ -280,7 +297,7 @@ export type BytesNotIP = Message<"buf.validate.conformance.cases.BytesNotIP"> & 
  * Use `create(BytesNotIPSchema)` to create a new message.
  */
 export const BytesNotIPSchema: GenMessage<BytesNotIP> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 14);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 15);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesIPv4
@@ -297,7 +314,7 @@ export type BytesIPv4 = Message<"buf.validate.conformance.cases.BytesIPv4"> & {
  * Use `create(BytesIPv4Schema)` to create a new message.
  */
 export const BytesIPv4Schema: GenMessage<BytesIPv4> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 15);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 16);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesNotIPv4
@@ -314,7 +331,7 @@ export type BytesNotIPv4 = Message<"buf.validate.conformance.cases.BytesNotIPv4"
  * Use `create(BytesNotIPv4Schema)` to create a new message.
  */
 export const BytesNotIPv4Schema: GenMessage<BytesNotIPv4> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 16);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 17);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesIPv6
@@ -331,7 +348,7 @@ export type BytesIPv6 = Message<"buf.validate.conformance.cases.BytesIPv6"> & {
  * Use `create(BytesIPv6Schema)` to create a new message.
  */
 export const BytesIPv6Schema: GenMessage<BytesIPv6> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 17);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 18);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesNotIPv6
@@ -348,7 +365,7 @@ export type BytesNotIPv6 = Message<"buf.validate.conformance.cases.BytesNotIPv6"
  * Use `create(BytesNotIPv6Schema)` to create a new message.
  */
 export const BytesNotIPv6Schema: GenMessage<BytesNotIPv6> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 18);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 19);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesIPv6Ignore
@@ -365,7 +382,7 @@ export type BytesIPv6Ignore = Message<"buf.validate.conformance.cases.BytesIPv6I
  * Use `create(BytesIPv6IgnoreSchema)` to create a new message.
  */
 export const BytesIPv6IgnoreSchema: GenMessage<BytesIPv6Ignore> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 19);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 20);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesUUID
@@ -382,7 +399,7 @@ export type BytesUUID = Message<"buf.validate.conformance.cases.BytesUUID"> & {
  * Use `create(BytesUUIDSchema)` to create a new message.
  */
 export const BytesUUIDSchema: GenMessage<BytesUUID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 20);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 21);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesNotUUID
@@ -399,7 +416,7 @@ export type BytesNotUUID = Message<"buf.validate.conformance.cases.BytesNotUUID"
  * Use `create(BytesNotUUIDSchema)` to create a new message.
  */
 export const BytesNotUUIDSchema: GenMessage<BytesNotUUID> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 21);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 22);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesUUIDIgnore
@@ -416,7 +433,7 @@ export type BytesUUIDIgnore = Message<"buf.validate.conformance.cases.BytesUUIDI
  * Use `create(BytesUUIDIgnoreSchema)` to create a new message.
  */
 export const BytesUUIDIgnoreSchema: GenMessage<BytesUUIDIgnore> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 22);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 23);
 
 /**
  * @generated from message buf.validate.conformance.cases.BytesExample
@@ -433,5 +450,5 @@ export type BytesExample = Message<"buf.validate.conformance.cases.BytesExample"
  * Use `create(BytesExampleSchema)` to create a new message.
  */
 export const BytesExampleSchema: GenMessage<BytesExample> = /*@__PURE__*/
-  messageDesc(file_buf_validate_conformance_cases_bytes, 23);
+  messageDesc(file_buf_validate_conformance_cases_bytes, 24);
 
