@@ -54,7 +54,7 @@
     }
   },
   "dependencies": {
-    "@bufbuild/cel": "0.6.1",
+    "@bufbuild/cel": "0.6.2",
     "@bufbuild/re2": "0.6.1"
   },
   "peerDependencies": {
