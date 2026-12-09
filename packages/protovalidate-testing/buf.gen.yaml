@@ -2,8 +2,8 @@
 version: v2
 clean: true
 inputs:
-  - module: buf.build/bufbuild/protovalidate:v1.2.2
-  - module: buf.build/bufbuild/protovalidate-testing:v1.2.2
+  - module: buf.build/bufbuild/protovalidate:v1.3.0
+  - module: buf.build/bufbuild/protovalidate-testing:v1.3.0
 plugins:
   # You will need to adapt these values to your environment:
   # https://protobufes.com/reference/environments/

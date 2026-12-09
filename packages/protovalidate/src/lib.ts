@@ -516,10 +516,10 @@ export class Ipv6 {
  * - The name can be 253 characters at most, excluding the optional trailing dot.
  */
 export function isHostname(this: string): boolean {
-  if (this.length > 253) {
+  const s = this.endsWith(".") ? this.substring(0, this.length - 1) : this;
+  if (s.length > 253) {
     return false;
   }
-  const s = this.endsWith(".") ? this.substring(0, this.length - 1) : this;
   let allDigits = false;
   // split hostname on '.' and validate each part
   for (const part of s.split(".")) {
