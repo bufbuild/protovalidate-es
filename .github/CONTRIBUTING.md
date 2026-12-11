@@ -8,9 +8,6 @@ That reply means we agree the problem is real and worth solving. If your change
 adds or changes exported APIs, please agree on the API in the issue as well. We
 may close pull requests from outside contributors without such an issue.
 
-If you found a security problem, don't open an issue or a pull request: please
-[report it privately][security].
-
 In your issue, pull request, and any other communications, please remember to
 treat your fellow contributors with respect!
 
@@ -91,6 +88,5 @@ We're much more likely to approve your changes if you:
 
 [fork]: https://github.com/bufbuild/protovalidate-es/fork
 [open-issue]: https://github.com/bufbuild/protovalidate-es/issues/new
-[security]: https://github.com/bufbuild/protovalidate-es/security/advisories/new
 [cla]: https://cla-assistant.io/bufbuild/protovalidate-es
 [commit-message]: https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
