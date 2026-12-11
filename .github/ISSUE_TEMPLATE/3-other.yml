@@ -1,0 +1,21 @@
+name: Other
+description: Anything that is not a bug or a feature request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for getting in touch!
+  - type: textarea
+    id: description
+    attributes:
+      label: What's up?
+      description: Tell us what's on your mind.
+    validations:
+      required: true
+  - type: input
+    id: use
+    attributes:
+      label: How do you use protovalidate-es?
+      description: A sentence about your project, or what you were working on. If you don't use it, just say so and how you came across this.
+    validations:
+      required: true
